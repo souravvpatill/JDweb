@@ -3,6 +3,7 @@ import {
   CalendarCheck, Phone, MessageCircle, Stethoscope, HeartHandshake, Award, Clock, Menu, X, User, Zap, MapPin, 
   SquareDot, ArrowRight, ShieldCheck, Play, ArrowLeft // ArrowLeft included for carousel navigation
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // Load Tailwind CSS configuration
 // NOTE: Assuming Tailwind CSS is available in the environment
@@ -872,6 +873,9 @@ const App = () => {
 
       {/* Sticky Mobile Contact Bar */}
       <MobileContactBar openModal={openModal} />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
 
     </div>
   );
